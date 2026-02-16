@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>VocalNav</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="card">
+    <h3>VocalNav</h3>
+
+    <!-- PRESET BUTTONS -->
+    <button data-q="What is this page about?" data-mode="navigate">
+      What is this page about?
+    </button>
+
+    <button data-q="What should I do next?" data-mode="navigate">
+      What should I do next?
+    </button>
+
+    <button data-q="Summarize this page" data-mode="summarize">
+      Summarize page
+    </button>
+
+    <button id="insightsBtn">
+  🧠 Page Insights
+</button>
+
+    <!-- FREE TEXT INPUT -->
+    <input
+      id="userInput"
+      type="text"
+      placeholder="Ask anything about this page..."
+    />
+
+    <button id="speakBtn">Speak</button>
+
+    <button id="askBtn">Ask</button>
+
+    <div id="output"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
